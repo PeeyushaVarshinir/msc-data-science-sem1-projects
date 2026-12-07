@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head><title>Add Task</title></head>
+<body>
+<h2>Add New Task</h2>
+<form action="AddTaskServlet" method="post">
+    Title: <input type="text" name="title" required><br><br>
+    Description: <textarea name="description"></textarea><br><br>
+    Status:
+    <select name="status">
+        <option value="PENDING">PENDING</option>
+        <option value="IN_PROGRESS">IN_PROGRESS</option>
+        <option value="DONE">DONE</option>
+    </select><br><br>
+    Due Date: <input type="date" name="dueDate"><br><br>
+    <input type="submit" value="Add Task">
+</form>
+<p><a href="ViewTaskServlet">Back to Dashboard</a></p>
+</body>
+</html>
