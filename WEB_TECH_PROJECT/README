@@ -1,0 +1,51 @@
+# Procrastinot: Task & Deadline Manager
+
+A multi-page web application that helps students track tasks and deadlines. Users register, log in, and manage their tasks by subject and priority, with a dashboard showing what's pending, completed and overdue. Built for the Web Technologies lab (MSc Data Science, Sem 1).
+
+## Features
+
+- User registration and login with session handling
+- Add, view, edit and delete tasks (title, subject, priority, deadline)
+- Mark tasks as completed
+- Filter and search tasks
+- Dashboard with total, completed, pending and overdue counts
+- Client-side form validation
+
+## Tech stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | HTML, CSS, JavaScript, jQuery |
+| Backend | Java Servlets |
+| Server | Apache Tomcat 10 |
+| Database | MySQL |
+
+## How it works
+
+User input → client-side validation → Servlet processing → MySQL → session and data handling → filtering and aggregation → dynamic output
+
+## Database
+
+Two tables with a one-to-many relationship (one user, many tasks):
+
+- **Users**: User_ID, Name, Email, Password
+- **Tasks**: Task_ID, User_ID (FK), Title, Subject, Priority, Deadline, Status, Created_At
+
+Overdue is calculated from the deadline and status rather than stored.
+
+## Project phases
+
+1. **Basic web interface and data input**: HTML pages, navigation, forms, JS validation
+2. **Client-server data flow**: GET/POST requests handled by Servlets on Tomcat
+3. **Data handling and state management**: sessions, dynamic tables
+4. **Data processing and final integration**: filtering, counting, dashboard summaries
+
+## Run it
+
+1. Create the MySQL database and tables
+2. Update the database username and password in the connection class
+3. Deploy the project to Tomcat 10 and open `http://localhost:8080/<project-name>`
+
+## Author
+
+Peeyusha Varshini R · MSc Data Science, Sem 1
