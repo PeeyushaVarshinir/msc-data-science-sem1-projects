@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | Procrastinot</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body class="auth-page">
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+
+            <div class="logo-icon">P</div>
+
+            <span>Procrastinot</span>
+
+        </a>
+
+
+        <div class="auth-nav-text">
+
+            Already have an account?
+
+            <a href="login.html">
+                Login
+            </a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= REGISTER ================= -->
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+
+            <!-- LEFT VISUAL SIDE -->
+
+            <div class="auth-visual register-visual">
+
+                <div class="visual-decoration decoration-one"></div>
+
+                <div class="visual-decoration decoration-two"></div>
+
+
+                <div class="visual-content">
+
+                    <div class="visual-star">
+                        ✦
+                    </div>
+
+
+                    <h2>
+                        Your productivity<br>
+                        starts here.
+                    </h2>
+
+
+                    <p>
+                        Create your Procrastinot account
+                        and take control of your tasks,
+                        deadlines and progress.
+                    </p>
+
+
+
+                    <!-- Productivity Preview -->
+
+                    <div class="progress-preview">
+
+
+                        <div class="progress-heading">
+
+                            <span>
+                                Weekly Progress
+                            </span>
+
+                            <strong>
+                                78%
+                            </strong>
+
+                        </div>
+
+
+                        <div class="progress-bar">
+
+                            <div class="progress-fill"></div>
+
+                        </div>
+
+
+                        <div class="progress-days">
+
+                            <span>M</span>
+                            <span>T</span>
+                            <span>W</span>
+                            <span>T</span>
+                            <span>F</span>
+                            <span>S</span>
+                            <span>S</span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="quote-box">
+
+                        <span>✦</span>
+
+                        Small progress is still progress.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RIGHT FORM SIDE -->
+
+            <div class="auth-form-section register-form">
+
+
+                <div class="auth-heading">
+
+                    <div class="auth-small-label">
+
+                        ✦ GET STARTED
+
+                    </div>
+
+
+                    <h1>
+                        Create your account
+                    </h1>
+
+
+                    <p>
+                        Start organizing your tasks
+                        and building better habits.
+                    </p>
+
+                </div>
+
+
+
+                <!-- REGISTER FORM: now actually submits to RegisterServlet -->
+
+                <form action="RegisterServlet" method="post" onsubmit="return validateRegister()">
+
+
+
+                    <!-- FULL NAME -->
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name">
+
+
+                        <small
+                            id="nameError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email">
+
+
+                        <small
+                            id="emailError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+
+                    <!-- PASSWORDS -->
+
+                    <div class="form-row">
+
+
+                        <!-- PASSWORD -->
+
+                        <div class="form-group">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Create password">
+
+
+                            <small
+                                id="passwordError"
+                                class="error-message">
+                            </small>
+
+                        </div>
+
+
+
+                        <!-- CONFIRM PASSWORD (client-side check only, not sent as its own field) -->
+
+                        <div class="form-group">
+
+                            <label for="confirmPassword">
+                                Confirm Password
+                            </label>
+
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm password">
+
+
+                            <small
+                                id="confirmPasswordError"
+                                class="error-message">
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- TERMS -->
+
+                    <div class="terms-row">
+
+                        <label>
+
+                            <input
+                                type="checkbox"
+                                required>
+
+                            I agree to the
+
+                            <a href="#">
+                                Terms & Conditions
+                            </a>
+
+                        </label>
+
+                    </div>
+
+
+
+                    <!-- SUBMIT -->
+
+                    <button
+                        type="submit"
+                        class="auth-submit">
+
+                        Create Account
+
+                        <span>→</span>
+
+                    </button>
+
+
+                </form>
+
+
+
+                <!-- DIVIDER -->
+
+                <div class="auth-divider">
+
+                    <span>
+                        or
+                    </span>
+
+                </div>
+
+
+
+                <!-- LOGIN LINK -->
+
+                <p class="switch-auth">
+
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login instead
+                    </a>
+
+                </p>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="auth-footer">
+
+        <span>
+            © 2026 Procrastinot
+        </span>
+
+
+        <span>
+            Plan less. Procrastinate less. Progress more.
+        </span>
+
+    </footer>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="JS/script.js"></script>
+
+    <script src="JS/validate-register.js"></script>
+
+
+</body>
+
+</html>

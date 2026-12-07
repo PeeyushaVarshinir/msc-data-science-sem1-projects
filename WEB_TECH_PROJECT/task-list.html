@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procrastinot - My Tasks</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="pro-dashboard task-list-page">
+
+    <!-- ================= TOP HEADER ================= -->
+    <header class="dashboard-header">
+        <a href="dashboard.html" class="dashboard-logo">
+
+    <div class="dashboard-logo-icon">
+        P
+    </div>
+
+    <span>
+        Procrastinot
+    </span>
+
+</a>
+
+        <div class="header-actions">
+            <button class="icon-button" title="Notifications">🔔</button>
+            <button id="themeToggle" class="theme-toggle" title="Toggle theme">🌙</button>
+            <div class="profile">
+                <div class="profile-avatar">PV</div>
+                <div class="profile-info">
+                    <strong>Student</strong>
+                    <small>My Workspace</small>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="dashboard-sidebar">
+        <div class="sidebar-label">MENU</div>
+
+        <nav>
+            <a href="dashboard.html" class="sidebar-link">
+                <span>▣</span>
+                Dashboard
+            </a>
+            <a href="task-list.html" class="sidebar-link active">
+                <span>✓</span>
+                My Tasks
+            </a>
+            <a href="add-task.html" class="sidebar-link">
+                <span>＋</span>
+                Add Task
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="sidebar-link logout-link">
+                <span>↪</span>
+                Logout
+            </a>
+        </div>
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="dashboard-main">
+
+        <section class="task-page-heading">
+            <div>
+                <div class="page-label">✦ TASK MANAGEMENT</div>
+                <h2>My Tasks</h2>
+                <p>Keep track of your pending and completed tasks.</p>
+            </div>
+            <a
+    href="add-task.html"
+    class="primary-dashboard-btn">
+
+    + Add New Task
+
+</a>
+        </section>
+
+        <section class="dashboard-card task-list-card">
+            <div class="card-header">
+                <div>
+                    <h3>All Tasks</h3>
+                    <p>Your current tasks and their status.</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Task</th>
+                            <th>Subject</th>
+                            <th>Priority</th>
+                            <th>Deadline</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Homework</strong></td>
+                            <td>Math</td>
+                            <td><span class="priority medium">Medium</span></td>
+                            <td>27 Aug 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Assignment Submission</strong></td>
+                            <td>Web Tech</td>
+                            <td><span class="priority high">High</span></td>
+                            <td>28 Aug 2026</td>
+                            <td><span class="status pending">Pending</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Quiz Prep</strong></td>
+                            <td>DSA</td>
+                            <td><span class="priority low">Low</span></td>
+                            <td>25 Aug 2026</td>
+                            <td><span class="status completed">Completed</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="sample-note">
+                ✦ Sample data shown for demonstration. Real tasks will be loaded from the database in a later phase.
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="dashboard-footer">
+        <p>© 2026 Procrastinot</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

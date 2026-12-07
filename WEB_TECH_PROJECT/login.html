@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Procrastinot</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body class="auth-page">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <div class="logo-icon">P</div>
+            <span>Procrastinot</span>
+        </a>
+
+        <div class="auth-nav-text">
+            Don't have an account?
+            <a href="register.html">Create one</a>
+        </div>
+
+    </nav>
+
+
+    <!-- ================= LOGIN ================= -->
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <!-- LEFT SIDE -->
+
+            <div class="auth-form-section">
+
+                <div class="auth-heading">
+
+                    <div class="auth-small-label">
+                        ✦ WELCOME BACK
+                    </div>
+
+                    <h1>Welcome back! 👋</h1>
+
+                    <p>
+                        Login to continue organizing your tasks
+                        and staying productive.
+                    </p>
+
+                </div>
+
+
+                <!-- LOGIN FORM: now actually submits to LoginServlet -->
+
+                <form action="LoginServlet" method="post" onsubmit="return validateLogin()">
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email">
+
+                        <small
+                            id="emailError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <div class="label-row">
+
+                            <label for="password">
+                                Password
+                            </label>
+
+                            <a href="#">
+                                Forgot password?
+                            </a>
+
+                        </div>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password">
+
+                        <small
+                            id="passwordError"
+                            class="error-message">
+                        </small>
+
+                    </div>
+
+
+                    <div class="remember-row">
+
+                        <label>
+
+                            <input type="checkbox">
+
+                            Remember me
+
+                        </label>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="auth-submit">
+
+                        Login
+
+                        <span>→</span>
+
+                    </button>
+
+                </form>
+
+
+                <div class="auth-divider">
+                    <span>or</span>
+                </div>
+
+
+                <p class="switch-auth">
+
+                    Don't have an account?
+
+                    <a href="register.html">
+                        Create an account
+                    </a>
+
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT SIDE -->
+
+            <div class="auth-visual">
+
+                <div class="visual-decoration decoration-one"></div>
+
+                <div class="visual-decoration decoration-two"></div>
+
+
+                <div class="visual-content">
+
+                    <div class="visual-star">
+                        ✦
+                    </div>
+
+
+                    <h2>
+                        One task at a time.<br>
+                        One step closer.
+                    </h2>
+
+
+                    <p>
+                        Turn your plans into progress
+                        and make procrastination a thing
+                        of the past.
+                    </p>
+
+
+                    <!-- Floating Task 1 -->
+
+                    <div class="floating-task task-one">
+
+                        <div class="floating-check">
+                            ✓
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Complete DSA Assignment
+                            </strong>
+
+                            <small>
+                                Completed
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Floating Task 2 -->
+
+                    <div class="floating-task task-two">
+
+                        <div class="floating-clock">
+                            ◷
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                DBMS Project
+                            </strong>
+
+                            <small>
+                                Due tomorrow
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="auth-footer">
+
+        <span>
+            © 2026 Procrastinot
+        </span>
+
+        <span>
+            Plan less. Procrastinate less. Progress more.
+        </span>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="JS/script.js"></script>
+
+    <script src="JS/validate-login.js"></script>
+
+</body>
+
+</html>

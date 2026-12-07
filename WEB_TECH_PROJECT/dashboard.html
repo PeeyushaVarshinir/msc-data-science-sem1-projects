@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Procrastinot - Dashboard</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+
+</head>
+
+
+<body class="pro-dashboard">
+
+
+    <!-- ================= TOP HEADER ================= -->
+
+    <header class="dashboard-header">
+
+        <div class="dashboard-logo">
+
+            <div class="dashboard-logo-icon">
+                P
+            </div>
+
+            <span>
+                Procrastinot
+            </span>
+
+        </div>
+
+
+        <div class="header-actions">
+
+            <button
+                class="icon-button"
+                title="Notifications">
+
+                🔔
+
+            </button>
+
+
+            <button
+                id="themeToggle"
+                class="theme-toggle"
+                title="Toggle theme">
+
+                🌙
+
+            </button>
+
+
+            <div class="profile">
+
+                <div class="profile-avatar">
+                    PV
+                </div>
+
+                <div class="profile-info">
+
+                    <strong>
+                        Student
+                    </strong>
+
+                    <small>
+                        My Workspace
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="dashboard-sidebar">
+
+
+        <div class="sidebar-label">
+            MENU
+        </div>
+
+
+       <nav>
+
+    <a href="dashboard.html" class="sidebar-link active">
+        <span>▣</span>
+        Dashboard
+    </a>
+
+    <a href="task-list.html" class="sidebar-link">
+        <span>✓</span>
+        My Tasks
+    </a>
+
+    <a href="add-task.html" class="sidebar-link">
+        <span>＋</span>
+        Add Task
+    </a>
+
+</nav>
+
+
+        <div class="sidebar-bottom">
+
+            <a
+                href="index.html"
+                class="sidebar-link logout-link">
+
+                <span>↪</span>
+                Logout
+
+            </a>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="dashboard-main">
+
+
+        <!-- WELCOME -->
+
+        <section class="dashboard-welcome">
+
+            <div>
+
+                <div class="welcome-label">
+                    ✦ YOUR PRODUCTIVITY SPACE
+                </div>
+
+                <h1>
+                    Good Afternoon! 👋
+                </h1>
+
+                <p>
+                    Let's make today productive.
+                    One task at a time.
+                </p>
+
+            </div>
+
+
+            <a
+                href="add-task.html"
+                class="primary-dashboard-btn">
+
+                + Add New Task
+
+            </a>
+
+        </section>
+
+
+
+        <!-- ================= STATISTICS ================= -->
+
+        <section class="stats-grid">
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon purple">
+                    ✓
+                </div>
+
+                <div>
+
+                    <span>
+                        Total Tasks
+                    </span>
+
+                    <strong>
+                        12
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon orange">
+                    ◷
+                </div>
+
+                <div>
+
+                    <span>
+                        Pending
+                    </span>
+
+                    <strong>
+                        5
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon green">
+                    ✓
+                </div>
+
+                <div>
+
+                    <span>
+                        Completed
+                    </span>
+
+                    <strong>
+                        4
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon red">
+                    !
+                </div>
+
+                <div>
+
+                    <span>
+                        High Priority
+                    </span>
+
+                    <strong>
+                        3
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ================= LOWER GRID ================= -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- TODAY'S TASKS -->
+
+            <div class="dashboard-card tasks-card">
+
+                <div class="card-heading">
+
+                    <div>
+
+                        <h2>
+                            Today's Tasks
+                        </h2>
+
+                        <p>
+                            Stay on top of what matters.
+                        </p>
+
+                    </div>
+
+
+                    <a href="task-list.html">
+                        View all →
+                    </a>
+
+                </div>
+
+
+                <div class="task-preview">
+
+
+                    <div class="preview-task">
+
+                        <div class="task-check">
+                            ○
+                        </div>
+
+                        <div class="task-details">
+
+                            <strong>
+                                Complete DSA Assignment
+                            </strong>
+
+                            <small>
+                                Data Structures
+                            </small>
+
+                        </div>
+
+                        <span class="task-priority high">
+                            High
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="preview-task">
+
+                        <div class="task-check">
+                            ○
+                        </div>
+
+                        <div class="task-details">
+
+                            <strong>
+                                DBMS Project
+                            </strong>
+
+                            <small>
+                                Database Management
+                            </small>
+
+                        </div>
+
+                        <span class="task-priority medium">
+                            Medium
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="preview-task completed-task">
+
+                        <div class="task-check checked">
+                            ✓
+                        </div>
+
+                        <div class="task-details">
+
+                            <strong>
+                                Web Tech Assignment
+                            </strong>
+
+                            <small>
+                                Web Technologies
+                            </small>
+
+                        </div>
+
+                        <span class="task-priority low">
+                            Low
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ================= PROGRESS ================= -->
+
+            <div class="dashboard-card progress-card">
+
+                <div class="card-heading">
+
+                    <div>
+
+                        <h2>
+                            Your Progress
+                        </h2>
+
+                        <p>
+                            This week's productivity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="progress-content">
+
+
+                    <div class="progress-circle">
+
+                        <div>
+
+                            <strong>
+                                78%
+                            </strong>
+
+                            <span>
+                                Complete
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-summary">
+
+                        <strong>
+                            Great progress! 🎉
+                        </strong>
+
+                        <p>
+                            You've completed 4 out of
+                            5 planned tasks.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- ================= DEADLINES ================= -->
+
+        <section class="dashboard-card deadlines-card">
+
+
+            <div class="card-heading">
+
+                <div>
+
+                    <h2>
+                        Upcoming Deadlines
+                    </h2>
+
+                    <p>
+                        Don't let important tasks sneak up on you.
+                    </p>
+
+                </div>
+
+
+                <a href="task-list.html">
+                    View tasks →
+                </a>
+
+            </div>
+
+
+            <div class="deadline-list">
+
+
+                <div class="deadline-item">
+
+                    <div class="deadline-date">
+
+                        <strong>
+                            18
+                        </strong>
+
+                        <span>
+                            MAY
+                        </span>
+
+                    </div>
+
+
+                    <div class="deadline-info">
+
+                        <strong>
+                            DBMS Assignment
+                        </strong>
+
+                        <span>
+                            Database Management Systems
+                        </span>
+
+                    </div>
+
+
+                    <span class="deadline-badge urgent">
+                        Tomorrow
+                    </span>
+
+                </div>
+
+
+
+                <div class="deadline-item">
+
+                    <div class="deadline-date">
+
+                        <strong>
+                            20
+                        </strong>
+
+                        <span>
+                            MAY
+                        </span>
+
+                    </div>
+
+
+                    <div class="deadline-info">
+
+                        <strong>
+                            DSA Project
+                        </strong>
+
+                        <span>
+                            Data Structures
+                        </span>
+
+                    </div>
+
+
+                    <span class="deadline-badge">
+                        3 days
+
+                    </span>
+
+                </div>
+
+
+
+                <div class="deadline-item">
+
+                    <div class="deadline-date">
+
+                        <strong>
+                            23
+                        </strong>
+
+                        <span>
+                            MAY
+                        </span>
+
+                    </div>
+
+
+                    <div class="deadline-info">
+
+                        <strong>
+                            Web Technology Assignment
+                        </strong>
+
+                        <span>
+                            Web Technologies
+                        </span>
+
+                    </div>
+
+
+                    <span class="deadline-badge">
+                        6 days
+                    </span>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <div class="sample-dashboard-note">
+
+            ✦ Sample dashboard data for Phase 1.
+            Real task statistics will be connected to the
+            database in a later phase.
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="dashboard-footer">
+
+        © 2026 Procrastinot
+        <span>•</span>
+        Plan less. Procrastinate less. Progress more.
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
