@@ -1,1 +1,52 @@
-this cotains the files under this dsa proejct
+# FinGuard: Financial Transaction Risk Analysis and Fraud Pattern Detection
+
+A Python project that analyzes transaction data, detects fraud patterns, and prioritizes the riskiest flagged transactions for review. Built for the Data Structures & Algorithms course (MSc Data Science, Sem 1), with every core DSA topic used in a real fraud-detection workflow.
+
+## What it does
+
+- Loads transactions from a CSV and runs fraud rules on them
+- Detects **Large Amount**, **Circular Transfer** and **Structuring Pattern** cases
+- Classifies each account as Low / Medium / High / Critical risk
+- Cleans incoming messy transaction batches before they join the system
+- Ranks flagged transactions so the highest-risk ones get reviewed first
+- Has an interactive Streamlit app that shows each algorithm step by step
+
+## DSA concepts used
+
+| Phase | Topics | Where they're used |
+|-------|--------|--------------------|
+| 1. Linear structures | Linked list, stack, queue, infix-to-postfix, iterative vs recursive | Transaction storage, rule evaluation, FIFO review queue |
+| 2. Trees & graphs | Binary tree, traversals, BST, adjacency list, DFS | Risk classification, account lookup, circular transfer detection |
+| 3. Searching & sorting | Linear/binary search, merge sort, max heap | Batch cleaning, account lookup, priority ranking |
+| 4. Algorithmic problem solving | Greedy | Reviewing highest-risk transactions first |
+
+## Project structure
+
+```
+dsa/
+├── finguard.py          # Phase 1 logic
+├── finguard_phase_2.py  # Phase 2 logic
+├── finguard_phase_3.py  # Phase 3 logic
+├── app.py               # Streamlit interface
+├── transactions.csv     # Dataset
+└── README.md
+```
+
+## Dataset
+
+`transactions.csv` is a synthetic dataset with deliberately planted fraud patterns (a circular transfer loop, structuring cases). Account IDs and amount ranges are modeled on the PaySim format for realism.
+
+## Run it
+
+```
+pip install streamlit graphviz
+streamlit run app.py
+```
+
+## Tech
+
+Python, Streamlit, Graphviz
+
+## Author
+
+Peeyusha Varshini R · MSc Data Science, Sem 1
